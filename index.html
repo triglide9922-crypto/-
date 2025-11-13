@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>フィトテラピー（植物療法）LP</title>
+    <!-- Tailwind CSS CDNの読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Interフォントの設定とカスタムCSS -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fbeb; /* 非常に薄いグリーン */
+        }
+        .hero-bg {
+            /* 木漏れ日のような柔らかいグリーンのグラデーション */
+            background: linear-gradient(180deg, rgba(236, 253, 245, 0.8) 0%, rgba(167, 243, 208, 0.4) 100%), 
+                        url('https://placehold.co/1200x800/e6f6e9/38b000?text=Gentle+Green+Forest') no-repeat center center;
+            background-size: cover;
+            min-height: 80vh; /* ファーストビューの高さを確保 */
+            display: flex;
+            align-items: center;
+        }
+        .cta-btn {
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+        }
+        .icon-box {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 3.5rem;
+            height: 3.5rem;
+            border-radius: 9999px;
+            background-color: #d1fae5; /* 薄いミントグリーン */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- 1. ファーストビュー（メインビジュアル） -->
+    <header class="hero-bg">
+        <div class="container mx-auto px-4 py-20 text-center">
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-emerald-900 leading-tight mb-4 animate-fadeInUp">
+                植物の力で、心と体をやさしく整える
+            </h1>
+            <p class="text-xl sm:text-2xl text-emerald-700 mb-10 font-medium">
+                Phytotherapy – フィトテラピーとは、自然の恵みで心身を癒す植物療法です。
+            </p>
+            <div class="space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="#contact" class="cta-btn inline-block px-10 py-4 text-lg font-bold text-white bg-emerald-600 rounded-full shadow-lg hover:bg-emerald-700">
+                    ワークショップを予約する
+                </a>
+                <a href="#experience" class="cta-btn inline-block px-10 py-4 text-lg font-bold text-emerald-700 bg-white rounded-full shadow-lg border border-emerald-500 hover:bg-emerald-50">
+                    フィトテラピーを体験する
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. フィトテラピーとは？（イントロ） -->
+        <section id="intro" class="py-20 bg-white">
+            <div class="container mx-auto px-4 max-w-4xl text-center">
+                <h2 class="text-3xl font-bold text-emerald-700 mb-10 border-b-2 border-emerald-200 pb-2">
+                    🌿 フィトテラピーとは？
+                </h2>
+                
+                <div class="text-left space-y-8">
+                    <p class="text-xl leading-relaxed">
+                        フィトテラピーは、ギリシャ語の
+                        <span class="font-bold text-emerald-600">Phyto（植物）</span> ＋ 
+                        <span class="font-bold text-emerald-600">Therapy（治療）</span>
+                        に由来し、日本語では**「植物療法」**を意味します。
+                    </p>
+                    <p class="text-xl leading-relaxed bg-emerald-50 p-6 rounded-lg shadow-inner">
+                        植物の持つ香りや成分を活かし、人間が本来持っている自然治癒力を高める、ヨーロッパで古くから伝わる伝統療法です。
+                    </p>
+                    <h3 class="text-2xl font-semibold text-emerald-800 pt-4">
+                        暮らしの中に生きる癒しの知恵
+                    </h3>
+                    <p class="text-xl leading-relaxed">
+                        「おばあちゃんの知恵」もその一部。ハーブや薬草、お茶など、特別なものではなく、私たちの暮らしの中に古くから生きる、身近でやさしい癒しの知恵として受け継がれています。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. フィトテラピーの活用法 -->
+        <section id="experience" class="py-20 bg-emerald-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-emerald-700 text-center mb-12">
+                    🍃 フィトテラピーの活用法
+                </h2>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+
+                    <!-- カード1: 飲む・食べる -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300">
+                        <div class="icon-box mb-4 text-2xl">☕️</div>
+                        <h3 class="text-xl font-bold text-emerald-800 mb-3">飲む・食べる（内側からのアプローチ）</h3>
+                        <p class="text-gray-600 mb-4">
+                            ハーブティー（ティザンヌ）やハーブを使った料理を通して、体の内側から優しくコンディションを整える方法をお伝えします。
+                        </p>
+                        <div class="text-center text-sm text-gray-500 italic">
+                            <!-- Canva向け指示 -->
+                            （ここに、ハーブティーのやさしい写真やイラストを配置）
+                        </div>
+                    </div>
+
+                    <!-- カード2: 塗る -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300">
+                        <div class="icon-box mb-4 text-2xl">💧</div>
+                        <h3 class="text-xl font-bold text-emerald-800 mb-3">塗る（触覚と感覚のアプローチ）</h3>
+                        <p class="text-gray-600 mb-4">
+                            アロマオイルやクリームを手作りするワークショップ体験。ご自身の手で作ることで、植物との繋がりをより深く感じられます。
+                        </p>
+                        <div class="text-center text-sm text-gray-500 italic">
+                             <!-- Canva向け指示 -->
+                            （ここに、アロマクラフトの作成風景写真を配置）
+                        </div>
+                    </div>
+
+                    <!-- カード3: 香る -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300">
+                        <div class="icon-box mb-4 text-2xl">🌸</div>
+                        <h3 class="text-xl font-bold text-emerald-800 mb-3">香る（空間と心の癒し）</h3>
+                        <p class="text-gray-600 mb-4">
+                            ディフューザーやルームスプレーなど、香りのアイテムを販売します。心を落ち着け、日々のストレスから解放される空間づくりにぴったりです。
+                        </p>
+                        <div class="text-center text-sm text-gray-500 italic">
+                             <!-- Canva向け指示 -->
+                            （ここに、ディフューザーやルームスプレーの写真を配置）
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. サービスメニュー -->
+        <section id="menu" class="py-20 bg-white">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl font-bold text-emerald-700 text-center mb-12 border-b-2 border-emerald-200 pb-2">
+                    サービスメニュー
+                </h2>
+
+                <!-- サービスメニューカード形式（レスポンシブ対応） -->
+                <div class="space-y-6">
+
+                    <!-- メニュー1: ハーブティーアドバイス -->
+                    <div class="bg-emerald-50 p-6 rounded-xl shadow-md border-l-4 border-emerald-500">
+                        <h3 class="text-2xl font-bold text-emerald-800 mb-2">ハーブティーアドバイス</h3>
+                        <p class="text-lg font-medium text-emerald-600 mb-3">形式: オンライン対応</p>
+                        <p class="text-gray-700">
+                            今のあなたに必要な栄養や、自分に合うハーブのブレンドを提案します。忙しい方でもご自宅で受けられるオンライン形式です。
+                        </p>
+                    </div>
+
+                    <!-- メニュー2: アロマワークショップ -->
+                    <div class="bg-emerald-50 p-6 rounded-xl shadow-md border-l-4 border-emerald-500">
+                        <h3 class="text-2xl font-bold text-emerald-800 mb-2">アロマワークショップ</h3>
+                        <p class="text-lg font-medium text-emerald-600 mb-3">形式: 対面・少人数制</p>
+                        <p class="text-gray-700">
+                            手作りクリームやバスソルト、季節のハーブを使ったアイテム作りを体験できます。五感で植物を感じる特別な時間です。
+                        </p>
+                    </div>
+
+                    <!-- メニュー3: 香るアイテム販売 -->
+                    <div class="bg-emerald-50 p-6 rounded-xl shadow-md border-l-4 border-emerald-500">
+                        <h3 class="text-2xl font-bold text-emerald-800 mb-2">香るアイテム販売</h3>
+                        <p class="text-lg font-medium text-emerald-600 mb-3">形式: 通販・イベント販売</p>
+                        <p class="text-gray-700">
+                            ルームスプレー、ハーブスティック、オリジナルのアロマブレンドなど、日常を彩る癒しアイテムを販売しています。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. お客様の声（例） -->
+        <section class="py-20 bg-emerald-100">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl font-bold text-emerald-700 text-center mb-12">
+                    🌼 お客様の声
+                </h2>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- 声 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-xl border-t-4 border-emerald-400">
+                        <p class="text-2xl mb-4 text-emerald-600 font-serif leading-relaxed">
+                            “香りを取り入れるだけで、気分がふっと軽くなりました。植物の力ってすごいですね。”
+                        </p>
+                        <p class="text-right font-medium text-gray-500">— お客様 A様（30代・女性）</p>
+                    </div>
+                    <!-- 声 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-xl border-t-4 border-emerald-400">
+                        <p class="text-2xl mb-4 text-emerald-600 font-serif leading-relaxed">
+                            “自分で作る体験が楽しくて、愛着が湧きました。毎日使うのが楽しみになり、ルーティンになっています。”
+                        </p>
+                        <p class="text-right font-medium text-gray-500">— お客様 B様（40代・女性）</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. ご予約・お問い合わせ -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-4 max-w-2xl text-center">
+                <h2 class="text-3xl font-bold text-emerald-700 mb-4">
+                    🌺 ご予約・お問い合わせ
+                </h2>
+                <p class="text-xl text-gray-600 mb-10">
+                    お気軽にご連絡ください。心身の状態に合わせた最適なサポートをご提案します。
+                </p>
+
+                <div class="space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#" class="cta-btn inline-block w-full sm:w-auto px-10 py-4 text-lg font-bold text-white bg-green-500 rounded-full shadow-lg hover:bg-green-600">
+                        LINEで予約する
+                    </a>
+                    <a href="#" class="cta-btn inline-block w-full sm:w-auto px-10 py-4 text-lg font-bold text-emerald-700 bg-white rounded-full shadow-lg border border-emerald-500 hover:bg-emerald-50">
+                        Instagramで相談する
+                    </a>
+                </div>
+
+                <div class="mt-12 p-6 bg-emerald-50 rounded-xl shadow-inner">
+                    <h3 class="text-xl font-semibold text-emerald-800 mb-4">連絡先情報</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <!-- QRコード配置欄 -->
+                        <div>
+                            <p class="text-sm font-medium text-gray-600 mb-2">LINE / Instagram QRコード</p>
+                            <img src="https://placehold.co/150x150/d1fae5/34d399?text=QR+Code" alt="QRコード配置欄" class="mx-auto rounded-lg shadow-md">
+                        </div>
+                        <!-- メールフォームリンク -->
+                        <div class="flex flex-col justify-center">
+                            <p class="text-lg font-medium text-gray-700 mb-2">メールでのお問い合わせ</p>
+                            <a href="mailto:info@example.com" class="text-emerald-600 hover:text-emerald-800 underline transition duration-200">
+                                メールフォームリンク
+                            </a>
+                            <p class="text-sm mt-1 text-gray-500">(info@example.com)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. フッター -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 flex flex-col sm:flex-row justify-between items-center">
+            <!-- シンプルなコピーライト -->
+            <p class="text-sm mb-4 sm:mb-0">
+                © 2025 [あなたの屋号／ブランド名]
+            </p>
+            <!-- SNSアイコンリンク (簡易的なプレースホルダー) -->
+            <div class="flex space-x-4 text-xl">
+                <!-- Instagram -->
+                <a href="#" class="hover:text-emerald-400 transition duration-200" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+                <!-- LINE (ここではメッセージアイコンを使用) -->
+                <a href="#" class="hover:text-emerald-400 transition duration-200" aria-label="LINE">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="M7.9 20A9.3 9.3 0 0 1 4 16.1C2.7 14.7 2 13 2 11.5A10.5 10.5 0 0 1 12 2c5.5 0 10 4.5 10 10s-4.5 10-10 10z"/><path d="M12 8l4 4-4 4"/></svg>
+                </a>
+                <!-- 公式サイト (リンクアイコンを使用) -->
+                <a href="#" class="hover:text-emerald-400 transition duration-200" aria-label="Official Website">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
